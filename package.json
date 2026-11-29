@@ -1,0 +1,14 @@
+{
+  "name": "sre-service-catalog-ownership-drift-validator",
+  "version": "1.0.0",
+  "description": "Reconciles service catalog ownership, SLOs, dependencies and alert routing against repo ownership and recent changes",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "reconcile": "node src/cli.js"
+  },
+  "license": "MIT"
+}

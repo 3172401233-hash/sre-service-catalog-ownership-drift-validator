@@ -1,0 +1,13 @@
+[
+  {
+    "type": "team-migration",
+    "fromTeam": "team-old-platform",
+    "toTeam": "team-platform",
+    "at": "2026-09-01"
+  },
+  {
+    "type": "service-deprecation",
+    "service": "auth-v1",
+    "at": "2026-08-01"
+  }
+]

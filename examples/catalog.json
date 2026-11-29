@@ -1,0 +1,27 @@
+[
+  {
+    "name": "billing",
+    "owners": ["team-payments", "team-legacy-billing"],
+    "dependencies": ["auth-v1"],
+    "docs": [
+      { "path": "docs/billing-runbook.md", "text": "Escalate to team-legacy-billing" }
+    ]
+  },
+  {
+    "name": "search",
+    "owner": "team-old-platform",
+    "dependencies": ["auth-v1", "recommend"]
+  },
+  {
+    "name": "auth-v1",
+    "owner": "team-identity"
+  },
+  {
+    "name": "recommend",
+    "owner": "team-growth"
+  },
+  {
+    "name": "reports",
+    "owner": "team-disbanded"
+  }
+]

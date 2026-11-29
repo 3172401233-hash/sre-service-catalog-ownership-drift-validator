@@ -1,0 +1,5 @@
+[
+  { "service": "billing", "owner": "team-payments", "target": 99.9 },
+  { "service": "search", "owner": "team-old-platform", "target": 99.5 },
+  { "service": "recommend", "owner": "team-growth", "target": 99.0 }
+]

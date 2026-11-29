@@ -1,0 +1,9 @@
+[
+  { "name": "team-payments", "status": "active" },
+  { "name": "team-legacy-billing", "status": "departed" },
+  { "name": "team-old-platform", "status": "departed" },
+  { "name": "team-platform", "status": "active" },
+  { "name": "team-identity", "status": "active" },
+  { "name": "team-growth", "status": "active" },
+  { "name": "team-disbanded", "status": "departed" }
+]

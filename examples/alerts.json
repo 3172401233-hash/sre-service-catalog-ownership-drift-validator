@@ -1,0 +1,6 @@
+[
+  { "service": "billing", "team": "team-legacy-billing", "channel": "#legacy-billing" },
+  { "service": "search", "team": "team-old-platform", "channel": "#old-platform" },
+  { "service": "recommend", "team": "team-growth", "channel": "#growth" },
+  { "service": "reports", "team": "team-disbanded", "channel": "#reports" }
+]

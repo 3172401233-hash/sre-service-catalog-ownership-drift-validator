@@ -1,0 +1,8 @@
+[
+  { "repo": "git/billing", "service": "billing", "team": "team-payments" },
+  { "repo": "git/search", "service": "search", "team": "team-old-platform" },
+  { "repo": "git/auth-v1", "service": "auth-v1", "team": "team-identity" },
+  { "repo": "git/recommend", "service": "recommend", "team": "team-growth" },
+  { "repo": "git/reports", "service": "reports", "team": "team-disbanded" },
+  { "repo": "git/scheduler", "service": "scheduler", "team": "team-platform" }
+]
